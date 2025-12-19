@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Envío de Quejas</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="Styles/styles.css"> 
+    <style>
+      
+        .complaint-container {
+            background-color: rgba(255, 255, 255, 0.8);
+            border-radius: 10px;
+            padding: 20px;
+            max-width: 600px;
+            margin: auto;
+            margin-top: 100px;
+            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .complaint-container input[type="text"],
+        .complaint-container input[type="email"],
+        .complaint-container textarea {
+            width: calc(100% - 20px);
+            margin-bottom: 10px;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        .complaint-container textarea {
+            resize: vertical;
+        }
+
+        .complaint-container button {
+            background-color: #C0392B;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .complaint-container button:hover {
+            background-color: #A93226;
+        }
+    </style>
+</head>
+<body>
+    <div class="background-container"></div>
+
+    <header class="d-flex justify-content-between align-items-center p-3">
+        <img class="logo img-fluid" src="imagenes/logo.jfif" alt="Logo">
+        <nav>
+            <ul class="nav">
+                <li class="nav-item"><a class="nav-link" href="PaginaMenu.html">MENÚ</a></li>
+                <li class="nav-item"><a class="nav-link" href="PaginaLogin.html">INICIAR SESIÓN</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="complaint-container">
+            <h1>Envía tu Queja</h1>
+            <form action="#" class="complaint-form">
+                <input type="text" name="nombre" placeholder="Nombres" required>
+                <input type="text" name="apellidos" placeholder="Apellidos" required>
+                <input type="email" name="email" placeholder="Correo Electrónico" required>
+                <textarea name="queja" placeholder="Describe tu queja..." rows="5" required></textarea>
+                <button type="submit">Enviar Queja</button>
+            </form>
+        </div>
+    </main>
+
+    <footer class="d-flex justify-content-center align-items-center p-3 mt-5">
+        <div class="footer-info text-white justify-content-center text-center">
+            <a href="PaginaLogoUbicacion.html" class="mb-2 text-white">Nuestra ubicación</a>
+            <a href="PaginaCalificacion.html" class="mb-2 text-white">Calificanos</a>
+            <a href="PaginaContactoRedes.html" class="mb-2 text-white">Nuestras Redes</a>
+            <a href="PaginasQuejas.html" class="mb-2 text-white">Reclamaciones</a>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script src="JavaScript/validacion_quejas.js"></script>
+</body>
+</html>

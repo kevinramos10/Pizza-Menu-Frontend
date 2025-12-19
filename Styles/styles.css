@@ -1,0 +1,174 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+body {
+    font-family: Arial, sans-serif; 
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header, footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #C0392B; 
+    padding: 0px 20px;
+}
+
+.logo {
+    width: 50px;
+    margin: 0px;
+    padding: 0px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #FFFFFF; 
+    font-weight: bold;
+}
+
+main {
+    padding: 20px;
+    text-align: center;
+    flex: 1;
+}
+
+h1, h3 {
+    margin-bottom: 20px;
+    color: white; 
+    text-shadow: 
+                -1px -1px 0 #000,  
+                1px -1px 0 #000,
+                -1px 1px 0 #000,
+                1px 1px 0 #000; 
+}
+
+.pizza-item {
+    background-color: #F39C12; 
+    padding: 10px 20px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+.pizza-name {
+    flex: 1;
+    text-align: center;
+    color: #FFFFFF;
+    font-weight: bold;
+    font-size: 1.5em;
+    padding: 20px;
+    border-radius: 5px;
+    position: relative;
+}
+
+.pizza-name::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5); 
+    border-radius: 5px;
+}
+
+.pizza-name span {
+    position: relative;
+    z-index: 1;
+}
+
+.americana .pizza-name {
+    background: url('../imagenes/americana.jpg') no-repeat center center;
+    background-size: cover;
+}
+
+.pepperoni .pizza-name {
+    background: url('../imagenes/pepperoni.jpg') no-repeat center center;
+    background-size: cover;
+}
+
+.pizza-descripcion {
+    text-align: justify;
+    margin: 0 20px;
+    color: #000000; 
+}
+
+.add-button {
+    background-color: #C0392B; 
+    color: #FFFFFF;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.add-button:hover {
+    background-color: #A93226;
+    
+}
+
+.menu_imagen {
+    max-width: 100%;
+    height: 200px; 
+    width: 100%;
+    object-fit: cover; 
+    border-radius: 5%;
+}
+
+.background-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('../imagenes/fondo.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    z-index: -1; 
+    filter: blur(5px); 
+}
+
+.fa-star-o {
+    color: #FFD700; 
+}
+
+textarea.form-control {
+    resize: none;
+    border-radius: 5px;
+}
+
+.btn-primary {
+    background-color: #C0392B;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #A93226;
+}
+
+.footer-info p {
+    margin: 0;
+    color: #FFFFFF; 
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-info a {
+    margin-right: 20px; 
+}
+
